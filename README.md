@@ -69,7 +69,7 @@ The detailed project report will be uploaded in PDF format.
 
 9. Demonstration Video
 
-Google Drive video link: [.]
+Google Drive video link: [https://drive.google.com/file/d/1JpK0bKUMQ0rzPTVt2_K8Lu83VGZNE7hA/view?usp=sharing]
 
 10. Internet used Discloser
 
